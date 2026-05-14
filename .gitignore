@@ -1,0 +1,4 @@
+.DS_Store
+.claude/launch.json
+*.log
+__pycache__/

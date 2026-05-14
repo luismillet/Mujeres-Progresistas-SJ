@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<!--
+  ================================================================
+  MUJERES PROGRESISTAS DE SAN JUAN
+  ================================================================
+  Antes de publicar, reemplazar los siguientes datos placeholder:
+
+  1. WhatsApp:   17871234567  (buscar en archivo — aparece en CTA "Únete" y footer)
+                 Formato: país+área+número, sin +, sin espacios
+  2. Instagram:  @mujeresprogresistassj  (verificar handle real)
+  3. Facebook:   /mujeresprogresistassj  (verificar handle real)
+  4. Email:      info@mujeresprogresistassj.org  (reemplazar con email oficial)
+  5. Galería:    fotos/ — añadir más fotos de talleres y encuentros
+  6. Testimonios: reemplazar placeholders con citas reales (nombre + barrio)
+  7. Actividades: cuando haya eventos confirmados, sustituir "Próx."
+                  por fecha real (día / mes)
+
+  Buscar "TODO" en el archivo para ver todas las notas activas.
+  ================================================================
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mujeres Progresistas San Juan — Fortaleciendo mujeres, familias y comunidades</title>
+<meta name="description" content="Mujeres Progresistas San Juan — movimiento comunitario liderado por Johanna Giusti Flores que fortalece a las mujeres, familias y comunidades de San Juan con educación financiera, desarrollo personal y redes de apoyo directo." />
+<meta name="keywords" content="Mujeres Progresistas, San Juan, Puerto Rico, Johanna Giusti Flores, empoderamiento mujer, desarrollo comunitario, educación financiera, liderazgo comunitario" />
+<meta name="author" content="Mujeres Progresistas de San Juan" />
+<meta name="theme-color" content="#1a3a6e" />
+
+<!-- Open Graph / Facebook / WhatsApp -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Mujeres Progresistas de San Juan" />
+<meta property="og:title" content="Mujeres Progresistas San Juan — Fortaleciendo mujeres, familias y comunidades" />
+<meta property="og:description" content="Cuando una mujer avanza, su familia progresa y su comunidad se fortalece. Movimiento comunitario en San Juan liderado por Johanna Giusti Flores." />
+<meta property="og:image" content="logo-oficial.png" />
+<meta property="og:image:alt" content="Logo Mujeres Progresistas de San Juan" />
+<meta property="og:locale" content="es_PR" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mujeres Progresistas San Juan" />
+<meta name="twitter:description" content="Cuando una mujer avanza, su familia progresa y su comunidad se fortalece." />
+<meta name="twitter:image" content="logo-oficial.png" />
+
+<!-- Schema.org: Organización -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Mujeres Progresistas de San Juan",
+  "alternateName":"Mujeres Progresistas SJ",
+  "description":"Movimiento comunitario que fortalece a las mujeres, familias y comunidades de San Juan, Puerto Rico.",
+  "logo":"logo-oficial.png",
+  "areaServed":{
+    "@type":"City",
+    "name":"San Juan",
+    "addressRegion":"PR",
+    "addressCountry":"US"
+  },
+  "founder":{
+    "@type":"Person",
+    "name":"Johanna Giusti Flores",
+    "jobTitle":"Presidenta",
+    "description":"Trabajadora social, madre y líder comunitaria."
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/png" href="logo-oficial.png" />
+<style>
+  :root{
+    /* Paleta directa del logo */
+    --navy:#1a3a6e;           /* azul "PROGRESISTAS" */
+    --navy-2:#243f6e;
+    --navy-deep:#122957;
+    --gold:#d4a84b;           /* dorado del arco y línea */
+    --gold-soft:#e8cf8e;
+    --gold-deep:#b8872e;
+    --magenta:#e6327d;        /* rosa "MUJERES" */
+    --magenta-deep:#c9206e;
+    --yellow:#f5c518;         /* pétalo amarillo */
+    --cyan:#2ec4d9;           /* pétalo celeste */
+    --blush:#f9e7ef;          /* lavanda/rosa pálido del fondo logo */
+    --blush-2:#fbeef2;
+    --cream:#fdf8ee;
+    --ink:#1a2340;
+    --muted:#6a6680;
+    --bg:#ffffff;
+    --bg-soft:#fdf6f1;        /* crema rosada */
+    --bg-soft-2:#f8ecef;
+    --line:rgba(26,58,110,0.10);
+    --shadow:0 4px 14px rgba(26,58,110,0.05);
+    --shadow-lg:0 12px 28px rgba(26,58,110,0.08);
+    --shadow-pink:0 10px 28px rgba(230,50,125,0.14);
+    --radius:16px;
+    --r-xs:12px;
+    --r-sm:16px;
+    --r-md:22px;
+    --r-full:999px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* sparkles decorativos inspirados en el logo */
+  .sparkle{position:absolute;pointer-events:none;opacity:.7;filter:drop-shadow(0 2px 6px rgba(212,168,75,.4));animation:twinkle 3.5s ease-in-out infinite}
+  .sparkle:nth-of-type(2n){animation-delay:.8s;animation-duration:4s}
+  .sparkle:nth-of-type(3n){animation-delay:1.6s;animation-duration:4.5s}
+  @keyframes twinkle{0%,100%{opacity:.3;transform:scale(.85)}50%{opacity:.9;transform:scale(1.1)}}
+  .sparkle svg{width:100%;height:100%}
+  .sparkle.s-gold path{fill:var(--gold)}
+  .sparkle.s-pink path{fill:var(--magenta)}
+  .sparkle.s-cyan path{fill:var(--cyan)}
+  .sparkle.s-yellow path{fill:var(--yellow)}
+  .gold-arc{
+    position:absolute;pointer-events:none;
+    width:120%;height:auto;left:-10%;top:-20%;
+    opacity:.5;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;color:var(--navy);letter-spacing:-0.01em;line-height:1.15}
+  h1{font-weight:700}
+  h2{font-weight:700}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .container{width:min(1180px,92%);margin:0 auto}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold-deep);
+  }
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--gold-deep)}
+  /* Sobre fondos oscuros usar gold-soft */
+  .leader .eyebrow,.join .eyebrow,footer .eyebrow{color:var(--gold-soft)}
+  .leader .eyebrow::before,.join .eyebrow::before,footer .eyebrow::before{background:var(--gold-soft)}
+  .section{padding:110px 0;position:relative}
+  .section-tight{padding:80px 0}
+  .section-wide{padding:140px 0}
+  .section-title{font-size:clamp(2rem,3.2vw,2.8rem);margin:14px 0 22px;max-width:820px}
+  .section-lead{font-size:1.08rem;color:var(--muted);max-width:720px;line-height:1.65}
+
+  /* NAV */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    backdrop-filter:saturate(160%) blur(14px);
+    background:rgba(255,255,255,0.78);
+    border-bottom:1px solid transparent;
+    transition:all .3s ease;
+  }
+  .nav.scrolled{
+    background:rgba(255,255,255,0.94);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 2px 20px rgba(12,30,62,.04);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img.logo-mark{
+    height:64px;width:auto;max-width:220px;object-fit:contain;
+    filter:drop-shadow(0 4px 10px rgba(26,58,110,.22)) drop-shadow(0 2px 4px rgba(230,50,125,.15));
+    transition:transform .25s ease, filter .25s ease;
+  }
+  .brand:hover img.logo-mark{
+    transform:scale(1.04);
+    filter:drop-shadow(0 6px 14px rgba(230,50,125,.28)) drop-shadow(0 2px 4px rgba(212,168,75,.2));
+  }
+  .nav.scrolled .brand img.logo-mark{height:52px}
+  .brand:hover img.logo-mark{transform:scale(1.03)}
+  .menu{display:flex;gap:34px;align-items:center}
+  .menu a{font-size:.92rem;font-weight:500;color:var(--ink);position:relative;transition:color .2s}
+  .menu a:hover{color:var(--magenta)}
+  .menu a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:linear-gradient(90deg,var(--magenta),var(--gold),var(--navy));transition:width .3s}
+  .menu a:hover::after{width:100%}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:13px 24px;border-radius:999px;
+    font-weight:600;font-size:.93rem;cursor:pointer;border:0;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--magenta) 0%,var(--magenta-deep) 100%);
+    color:#fff;box-shadow:var(--shadow-pink);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(230,50,125,.30)}
+  .btn-outline{
+    background:transparent;color:var(--navy);
+    border:1.5px solid var(--gold);
+  }
+  .btn-outline:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .btn-gold{
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold) 60%,var(--gold-deep));color:var(--navy);
+    box-shadow:0 8px 22px rgba(212,168,75,.28);
+  }
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(212,168,75,.36)}
+  .btn svg{width:16px;height:16px}
+  .burger{display:none;background:transparent;border:0;cursor:pointer;padding:8px}
+  .burger span{display:block;width:22px;height:2px;background:var(--navy);margin:5px 0;transition:transform .3s, opacity .2s}
+
+  /* HERO — inspirado en fondo del logo: rosa lavanda + arco dorado + confetti */
+  .hero{
+    position:relative;padding:170px 0 120px;overflow:hidden;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(230,50,125,.14), transparent 60%),
+      radial-gradient(1000px 520px at -5% 5%, rgba(46,196,217,.10), transparent 55%),
+      radial-gradient(900px 500px at 50% 110%, rgba(245,197,24,.10), transparent 60%),
+      linear-gradient(180deg,#fbeef2 0%,#f9e7ef 35%,#fdf8ee 100%);
+  }
+  /* confetti del hero eliminado — limpieza A1 */
+  /* arco dorado estilo logo */
+  .hero .arc{
+    position:absolute;top:-80px;left:-5%;width:110%;height:320px;
+    pointer-events:none;opacity:.55;
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,4.6vw,4rem);margin:18px 0 22px}
+  .hero h1 .accent{color:var(--magenta)}
+  .hero h1 .pink{color:var(--magenta)}
+  .hero h1 .nav-c{color:var(--navy)}
+  .hero p.lead{font-size:1.14rem;color:var(--muted);max-width:560px;margin-bottom:34px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-meta{margin-top:50px;display:flex;flex-wrap:wrap;gap:34px}
+  .hero-meta .item{display:flex;flex-direction:column}
+  .hero-meta .item strong{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.7rem;line-height:1}
+  .hero-meta .item span{font-size:.78rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+
+  .hero-visual{position:relative;display:flex;flex-direction:column;align-items:center;gap:28px}
+
+  /* Logo como protagonista del hero — sin card oscuro */
+  .hero-logo-wrap{
+    position:relative;width:100%;max-width:520px;aspect-ratio:1/1;
+    display:flex;align-items:center;justify-content:center;
+    isolation:isolate;
+  }
+  .hero-glow{
+    position:absolute;inset:6%;z-index:1;pointer-events:none;border-radius:50%;
+    background:
+      radial-gradient(closest-side at 50% 50%, rgba(230,50,125,.22), transparent 70%),
+      radial-gradient(closest-side at 30% 70%, rgba(212,168,75,.22), transparent 70%),
+      radial-gradient(closest-side at 70% 30%, rgba(46,196,217,.18), transparent 70%);
+    filter:blur(18px);
+    animation:haloPulse 5s ease-in-out infinite;
+  }
+  @keyframes haloPulse{
+    0%,100%{opacity:.7;transform:scale(1)}
+    50%{opacity:1;transform:scale(1.06)}
+  }
+  .hero-orbits{position:absolute;inset:0;z-index:2;pointer-events:none}
+  .hero-orbits .orbit{
+    position:absolute;border-radius:50%;border:1px dashed rgba(212,168,75,.35);
+    animation:spin 38s linear infinite;
+  }
+  .hero-orbits .o1{inset:4%;}
+  .hero-orbits .o2{inset:14%;border-color:rgba(230,50,125,.22);animation-duration:52s;animation-direction:reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero-logo{
+    position:relative;z-index:3;width:88%;height:auto;display:block;
+    filter:
+      drop-shadow(0 22px 40px rgba(26,58,110,.22))
+      drop-shadow(0 10px 22px rgba(230,50,125,.18))
+      drop-shadow(0 4px 10px rgba(0,0,0,.12));
+    transition:transform .5s ease;
+  }
+  .hero-logo-wrap:hover .hero-logo{transform:scale(1.02)}
+
+  /* Ribbon flotante sobre el logo */
+  .hero-ribbon,.hero-ribbon-float{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--magenta),var(--magenta-deep));color:#fff;
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;
+    padding:10px 18px;border-radius:999px;box-shadow:var(--shadow-pink);
+    border:1px solid rgba(232,207,142,.35);
+  }
+  .hero-ribbon-float{
+    position:absolute;top:8%;left:50%;transform:translateX(-50%);z-index:4;white-space:nowrap;
+  }
+  .hero-ribbon .rib-dot,.hero-ribbon-float .rib-dot{
+    width:7px;height:7px;border-radius:50%;background:var(--gold-soft);
+    box-shadow:0 0 0 3px rgba(232,207,142,.3);
+  }
+
+  /* Sello / cita bajo el logo */
+  .hero-seal{
+    position:relative;z-index:3;width:100%;max-width:520px;
+    background:rgba(255,255,255,.7);
+    border:1px solid rgba(212,168,75,.3);
+    border-radius:22px;padding:22px 26px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 14px 34px rgba(26,58,110,.10);
+    text-align:left;
+  }
+  .hero-seal .seal-tag{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+    color:var(--gold-deep);margin-bottom:10px;
+  }
+  .hero-seal .seal-tag .sd{
+    width:8px;height:8px;border-radius:50%;
+    background:linear-gradient(135deg,var(--magenta),var(--gold));
+    box-shadow:0 0 0 3px rgba(212,168,75,.18);
+  }
+  .hero-seal p{
+    font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;
+    color:var(--navy);line-height:1.35;margin:0;
+  }
+  .hero-seal p em{
+    font-style:normal;
+    background:linear-gradient(90deg,var(--magenta),var(--gold-deep));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-badge{
+    position:absolute;bottom:-22px;right:-22px;
+    background:#fff;border-radius:20px;padding:18px 22px;
+    box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);
+  }
+  .hero-badge .dot{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--magenta),var(--gold));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;box-shadow:0 6px 14px rgba(230,50,125,.35)}
+  .hero-badge{border-color:var(--gold-soft)}
+  .hero-badge .txt{display:flex;flex-direction:column;line-height:1.2}
+  .hero-badge strong{color:var(--navy);font-size:.95rem}
+  .hero-badge span{font-size:.78rem;color:var(--muted)}
+
+  .shape-deco{position:absolute;opacity:.16;pointer-events:none}
+  .shape-1{top:40px;right:60px;width:220px;height:220px;background:radial-gradient(circle,var(--yellow),transparent 70%);filter:blur(20px)}
+  .shape-2{bottom:-40px;left:-20px;width:260px;height:260px;background:radial-gradient(circle,var(--magenta),transparent 70%);filter:blur(30px);opacity:.12}
+  .shape-3{top:25%;left:40%;width:140px;height:140px;background:radial-gradient(circle,var(--cyan),transparent 70%);filter:blur(30px);opacity:.1}
+
+  /* QUIENES SOMOS */
+  .about{background:linear-gradient(180deg,#ffffff 0%,#fffaf0 35%,#fdf2e6 65%,#fbeef2 100%);position:relative;overflow:hidden}
+  .about::before{
+    content:"";position:absolute;top:-100px;right:-80px;width:400px;height:400px;
+    background:radial-gradient(circle,rgba(230,50,125,.08),transparent 65%);border-radius:50%;pointer-events:none;
+  }
+  .about::after{
+    content:"";position:absolute;bottom:-60px;left:-60px;width:360px;height:360px;
+    background:radial-gradient(circle,rgba(212,168,75,.10),transparent 65%);border-radius:50%;pointer-events:none;
+  }
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+  .about-visual{position:relative}
+  .about-visual .panel{
+    border-radius:var(--r-md);overflow:hidden;box-shadow:var(--shadow-lg);
+    aspect-ratio:1/1;
+    background:linear-gradient(135deg,#f5f2ec,#ffffff);
+  }
+  .about-visual .panel img{width:100%;height:100%;object-fit:cover}
+  .about-visual .panel.secondary{
+    position:absolute;width:55%;aspect-ratio:1/1;right:-18px;bottom:-28px;
+    border:6px solid #fff;
+  }
+  .about p{color:var(--muted);font-size:1.05rem;margin-bottom:18px}
+  .about .sig{
+    margin-top:30px;display:flex;gap:16px;align-items:center;
+    padding:18px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow)
+  }
+  .about .sig svg{width:28px;height:28px;color:var(--gold);flex-shrink:0}
+  .about .sig p{margin:0;font-style:italic;color:var(--navy);font-size:1rem;font-family:'Playfair Display',serif}
+
+  /* LIDERAZGO */
+  .leader{
+    background:
+      radial-gradient(1000px 500px at 80% 10%, rgba(230,50,125,.20), transparent 60%),
+      linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 60%,#2b4a85 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .leader h2{color:#fff}
+  .leader .eyebrow{color:var(--gold-soft)}
+  .leader .eyebrow::before{background:var(--gold-soft)}
+  .leader-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center;position:relative;z-index:1}
+  .leader-photo{
+    position:relative;border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/5;
+    box-shadow:var(--shadow-lg);
+    background:linear-gradient(135deg,#1f3569,#162c57);
+  }
+  .leader-photo img{width:100%;height:100%;object-fit:cover}
+  .leader-photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 45%,rgba(12,30,62,.88));
+  }
+  .leader-name{
+    position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:#fff;
+  }
+  .leader-name .tag{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border-radius:999px;font-size:.68rem;letter-spacing:.22em;
+    text-transform:uppercase;font-weight:600;color:var(--gold-soft);
+    background:rgba(255,255,255,.08);border:1px solid rgba(232,207,142,.4);
+    backdrop-filter:blur(8px);margin-bottom:10px;
+  }
+  .leader-name .tag::before{
+    content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);
+    box-shadow:0 0 0 3px rgba(212,168,75,.3);
+  }
+  .leader-name strong{
+    display:block;font-family:'Playfair Display',serif;font-size:1.45rem;color:#fff;margin-bottom:4px;
+  }
+  .leader-name em{
+    font-style:normal;color:rgba(255,255,255,.75);font-size:.85rem;letter-spacing:.04em;
+  }
+  .leader-quote{
+    margin-top:24px;padding:18px 22px;border-left:3px solid var(--gold);
+    background:rgba(255,255,255,.05);border-radius:0 12px 12px 0;
+    font-family:'Playfair Display',serif;font-style:italic;font-size:1.08rem;
+    color:var(--gold-soft) !important;line-height:1.5;
+  }
+  .leader p{color:rgba(255,255,255,.82);font-size:1.05rem;margin-bottom:18px}
+  .leader .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+  .leader .value{
+    padding:18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(8px);
+  }
+  .leader .value strong{display:block;color:var(--gold-soft);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:6px}
+  .leader .value span{font-size:.95rem;color:#fff}
+
+  /* PILARES */
+  .pillars{
+    background:
+      radial-gradient(600px 300px at 10% 0%, rgba(230,50,125,.08), transparent 60%),
+      radial-gradient(600px 300px at 90% 100%, rgba(46,196,217,.06), transparent 60%),
+      linear-gradient(180deg,#fbeef2 0%,#fdf8ee 100%);
+    position:relative;
+  }
+  /* confetti de pillars eliminado — limpieza A1 */
+  .pillars-head{text-align:center;margin-bottom:60px}
+  .pillars-head h2{margin-left:auto;margin-right:auto}
+  .pillars-head .section-lead{margin:0 auto}
+  .pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .pillar{
+    padding:40px 32px;border-radius:var(--radius);background:#fff;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:transform .3s ease, box-shadow .3s ease;
+    position:relative;overflow:hidden;
+  }
+  .pillar::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:4px;
+    background:var(--accent);
+  }
+  .pillar.p1{--accent:linear-gradient(90deg,var(--magenta),var(--magenta-deep))}
+  .pillar.p2{--accent:linear-gradient(90deg,var(--navy),var(--navy-deep))}
+  .pillar.p3{--accent:linear-gradient(90deg,var(--gold),var(--gold-deep))}
+  .pillar:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+  .pillar .icon{
+    width:62px;height:62px;border-radius:16px;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:22px;color:#fff;font-size:1.6rem;
+    background:var(--accent);
+  }
+  .pillar h3{font-size:1.42rem;margin-bottom:14px;color:var(--navy)}
+  .pillar p{color:var(--muted);font-size:.98rem;margin-bottom:20px}
+  .pillar ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .pillar ul li{font-size:.92rem;color:var(--ink);display:flex;align-items:center;gap:10px}
+  .pillar ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+  /* INICIATIVAS */
+  .initiatives{background:linear-gradient(180deg,#fff 0%,#fdf8ee 100%);position:relative}
+  .init-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:50px}
+  .init-card{
+    border-radius:var(--radius);overflow:hidden;background:#fff;
+    border:1px solid var(--line);transition:all .3s;
+    display:flex;flex-direction:column;
+  }
+  .init-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px);border-color:transparent}
+  .init-visual{height:180px;position:relative;overflow:hidden}
+  .init-visual img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .init-card:hover .init-visual img{transform:scale(1.06)}
+  .init-tag{
+    position:absolute;top:16px;left:16px;
+    background:rgba(255,255,255,.95);padding:6px 14px;border-radius:999px;
+    font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);
+  }
+  .init-body{padding:28px 26px;flex:1;display:flex;flex-direction:column}
+  .init-body h3{font-size:1.2rem;margin-bottom:12px}
+  .init-body p{color:var(--muted);font-size:.94rem;margin-bottom:18px;flex:1}
+  .init-body .who{
+    display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--gold);
+    font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding-top:14px;border-top:1px solid var(--line);
+  }
+
+  /* IMPACTO */
+  .impact{
+    background:
+      radial-gradient(700px 400px at 20% 15%, rgba(230,50,125,.12), transparent 60%),
+      radial-gradient(700px 400px at 85% 85%, rgba(30,58,95,.14), transparent 60%),
+      linear-gradient(180deg,#fbeef2 0%,#f6ecee 30%,#ecebee 60%,#dde1ec 100%);
+    position:relative;overflow:hidden;
+  }
+  .impact::before{
+    content:"";position:absolute;top:-30%;right:-10%;width:500px;height:500px;
+    background:radial-gradient(circle,rgba(245,197,24,.14),transparent 60%);pointer-events:none;
+  }
+  .impact::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:120px;
+    background:linear-gradient(180deg,transparent 0%,rgba(30,58,95,.10) 100%);pointer-events:none;
+  }
+  .impact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:center;position:relative;z-index:1}
+  .impact-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .stat{
+    padding:34px 28px;border-radius:var(--radius);background:#fff;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    text-align:left;transition:transform .3s;
+  }
+  .stat:hover{transform:translateY(-4px)}
+  .stat .num{
+    font-family:'Playfair Display',serif;font-weight:800;color:var(--navy);
+    font-size:clamp(2.4rem,3.5vw,3rem);line-height:1;
+  }
+  .stat .label{
+    margin-top:10px;font-size:.88rem;color:var(--muted);
+    letter-spacing:.04em;
+  }
+
+  /* GALLERY */
+  .gallery{background:linear-gradient(180deg,#fff 0%,#fdf8ee 100%);position:relative;overflow:hidden}
+  .gallery::before{
+    content:"";position:absolute;top:-60px;right:-60px;width:320px;height:320px;
+    background:radial-gradient(circle,rgba(230,50,125,.08),transparent 65%);border-radius:50%;pointer-events:none;
+  }
+  .gallery-grid{
+    display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:130px;gap:14px;margin-top:50px;
+  }
+  .gshot{
+    position:relative;border-radius:16px;overflow:hidden;
+    box-shadow:var(--shadow);border:1px solid var(--line);
+    transition:transform .35s ease, box-shadow .35s ease;
+  }
+  .gshot:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .gshot img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gshot:hover img{transform:scale(1.06)}
+  .gshot .cap{
+    position:absolute;left:0;right:0;bottom:0;padding:14px 16px;z-index:2;
+    background:linear-gradient(180deg,transparent,rgba(12,30,62,.9));
+    color:#fff;font-size:.82rem;font-weight:500;letter-spacing:.02em;line-height:1.3;
+  }
+  .gshot.big{grid-column:span 3;grid-row:span 2}
+  .gshot.tall{grid-column:span 2;grid-row:span 2}
+  .gshot.wide{grid-column:span 2;grid-row:span 1}
+  /* Placeholders ocultos hasta tener fotos reales — TODO: remover cuando lleguen */
+  .gshot.ph{display:none !important}
+  .gshot.ph span{
+    color:var(--gold-deep);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;
+    display:flex;align-items:center;gap:8px;
+  }
+  .gshot.ph span::before{content:"+";font-size:1.4rem;color:var(--magenta);line-height:1}
+  @media (max-width:960px){
+    .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+    .gshot.big,.gshot.tall,.gshot.wide{grid-column:span 2;grid-row:span 1}
+  }
+
+  /* TESTIMONIOS */
+  .testimonials{
+    background:
+      radial-gradient(700px 400px at 90% 10%, rgba(46,196,217,.08), transparent 60%),
+      linear-gradient(180deg,#fdf8ee 0%,#fbeef2 100%);
+    position:relative;
+  }
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:50px}
+  .test-card{
+    background:#fff;padding:36px 30px;border-radius:var(--radius);
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    position:relative;
+  }
+  .test-card::before{
+    content:"\201C";position:absolute;top:-10px;left:22px;
+    font-family:'Playfair Display',serif;font-size:4.5rem;color:var(--gold);line-height:1;
+  }
+  .test-card p{color:var(--ink);font-size:1rem;font-style:italic;margin:28px 0 24px;line-height:1.7}
+  .test-who{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line)}
+  .test-avatar{
+    width:52px;height:52px;border-radius:50%;
+    background:linear-gradient(135deg,var(--magenta),var(--gold));color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.1rem;
+    flex-shrink:0;
+  }
+  .test-who strong{display:block;color:var(--navy);font-size:.98rem}
+  .test-who span{color:var(--muted);font-size:.85rem}
+
+  /* ACTIVIDADES */
+  .activities{background:linear-gradient(180deg,#fbeef2 0%,#fff 100%)}
+  .act-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+  .act{
+    display:flex;gap:18px;padding:26px;border-radius:var(--radius);
+    background:#fff;border:1px solid var(--line);transition:all .3s;
+  }
+  .act:hover{border-color:var(--gold);background:var(--bg-soft)}
+  .act .date{
+    flex-shrink:0;width:64px;height:72px;border-radius:12px;
+    background:linear-gradient(180deg,var(--navy-deep),var(--navy));color:#fff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    box-shadow:0 6px 14px rgba(26,58,110,.25);position:relative;overflow:hidden;
+  }
+  .act .date::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--magenta),var(--gold),var(--cyan));
+  }
+  .act .date.upcoming{
+    background:linear-gradient(180deg,var(--magenta),var(--magenta-deep));
+    box-shadow:0 6px 14px rgba(230,50,125,.25);
+  }
+  .act .date.upcoming strong{font-size:2rem;color:var(--gold-soft);animation:twinkle 2s ease-in-out infinite}
+  .act .date.upcoming span{color:rgba(255,255,255,.85)}
+  .act .date strong{font-family:'Playfair Display',serif;font-size:1.6rem;line-height:1}
+  .act .date span{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin-top:4px}
+  .act-body h4{font-size:1.05rem;color:var(--navy);margin-bottom:6px}
+  .act-body p{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .act-body .meta{display:flex;gap:14px;font-size:.78rem;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+
+  /* INVOLUCRATE */
+  .join{
+    background:
+      radial-gradient(900px 500px at 20% 30%, rgba(230,50,125,.30), transparent 55%),
+      linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .join .container{position:relative;z-index:1}
+  .join h2{color:#fff;max-width:760px}
+  .join .section-lead{color:rgba(255,255,255,.78);max-width:700px}
+  .join-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+  .join-card{
+    padding:34px 28px;border-radius:var(--radius);
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);transition:all .3s;
+  }
+  .join-card:hover{background:rgba(255,255,255,.1);transform:translateY(-4px)}
+  .join-card .icon{
+    width:54px;height:54px;border-radius:14px;
+    background:linear-gradient(135deg,var(--magenta),#c9206e);
+    display:flex;align-items:center;justify-content:center;margin-bottom:22px;
+  }
+  .join-card.c2 .icon{background:linear-gradient(135deg,var(--gold),var(--gold-deep))}
+  .join-card.c3 .icon{background:linear-gradient(135deg,#3d6cb4,var(--navy))}
+  .join-card h3{color:#fff;font-size:1.2rem;margin-bottom:10px}
+  .join-card p{color:rgba(255,255,255,.78);font-size:.94rem}
+  .join-cta{margin-top:50px;text-align:center}
+  .join-cta .btn{padding:16px 36px;font-size:1rem}
+
+  /* ALIANZAS */
+  .allies{background:linear-gradient(180deg,#fff 0%,#fdf8ee 100%)}
+  .allies-row{
+    display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:50px;align-items:center;
+  }
+  .ally{
+    padding:26px 18px;border-radius:14px;border:1px dashed var(--line);
+    display:flex;align-items:center;justify-content:center;min-height:90px;
+    background:var(--bg-soft);transition:all .3s;text-align:center;
+  }
+  .ally:hover{border-style:solid;border-color:var(--gold);background:#fff;box-shadow:var(--shadow)}
+  .ally span{font-family:'Playfair Display',serif;color:var(--navy);font-weight:600;font-size:1rem;letter-spacing:.04em}
+
+  /* VISION */
+  .vision{
+    background:
+      radial-gradient(800px 500px at 50% 30%, rgba(230,50,125,.08), transparent 60%),
+      radial-gradient(800px 500px at 50% 70%, rgba(212,168,75,.12), transparent 60%),
+      linear-gradient(180deg,#fdf8ee 0%,#fbeef2 100%);
+    text-align:center;position:relative;overflow:hidden;
+  }
+  .vision::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+    background-image:
+      radial-gradient(circle at 10% 20%, var(--gold) 1.2px, transparent 2px),
+      radial-gradient(circle at 90% 80%, var(--magenta) 1.4px, transparent 2px);
+  }
+  .vision-wrap{max-width:880px;margin:0 auto}
+  .vision blockquote{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(1.6rem,2.6vw,2.3rem);
+    color:var(--navy);font-weight:600;line-height:1.35;
+    margin:30px 0;
+  }
+  .vision blockquote .high{
+    background:linear-gradient(90deg,var(--magenta),var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .vision .divider{
+    width:80px;height:3px;background:linear-gradient(90deg,var(--magenta),var(--gold),var(--navy));
+    border-radius:999px;margin:40px auto;
+  }
+  .vision .vision-wrap{position:relative;z-index:1}
+  .vision .tag{
+    font-style:italic;color:var(--muted);font-size:1.05rem;max-width:640px;margin:0 auto;
+  }
+
+  /* Card clickable (Johanna) */
+  .team-card-action{
+    cursor:pointer;text-align:center;font:inherit;color:inherit;width:100%;
+    position:relative;
+  }
+  .team-card-action::after{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;border-radius:var(--radius) var(--radius) 0 0;
+    background:linear-gradient(90deg,var(--magenta),var(--gold));opacity:.9;
+  }
+  .team-card-action .card-more{
+    display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
+    color:var(--gold-soft);
+  }
+  .team-card-action:hover .card-more{color:#fff}
+  .team-card-action:hover .card-more svg{transform:translateX(3px);transition:transform .25s}
+
+  /* MODAL */
+  .modal{
+    position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;
+    padding:20px;
+  }
+  .modal.open{display:flex;animation:modalIn .25s ease}
+  .modal-backdrop{
+    position:absolute;inset:0;background:rgba(10,14,30,.72);backdrop-filter:blur(6px);cursor:pointer;
+  }
+  .modal-panel{
+    position:relative;z-index:2;background:#fff;border-radius:var(--r-md);
+    max-width:860px;width:100%;max-height:90vh;overflow:auto;
+    box-shadow:0 30px 80px rgba(0,0,0,.45);
+    border:1px solid rgba(212,168,75,.3);
+    animation:panelIn .3s cubic-bezier(.2,.9,.3,1.2);
+  }
+  @keyframes modalIn{from{opacity:0}to{opacity:1}}
+  @keyframes panelIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+  .modal-close{
+    position:absolute;top:14px;right:14px;z-index:3;
+    width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.08);
+    display:flex;align-items:center;justify-content:center;color:var(--navy);
+    cursor:pointer;transition:all .2s;
+  }
+  .modal-close:hover{background:var(--magenta);color:#fff;transform:rotate(90deg)}
+  .modal-grid{
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:0;align-items:stretch;
+  }
+  .modal-photo{
+    position:relative;overflow:hidden;min-height:380px;
+    border-radius:var(--r-md) 0 0 var(--r-md);
+  }
+  .modal-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .modal-photo::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,transparent 50%,rgba(12,30,62,.4) 100%);
+  }
+  .modal-tag{
+    position:absolute;top:18px;left:18px;z-index:2;
+    background:linear-gradient(135deg,var(--magenta),var(--magenta-deep));color:#fff;
+    padding:8px 16px;border-radius:999px;
+    font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;
+    box-shadow:var(--shadow-pink);
+  }
+  .modal-body{padding:44px 40px}
+  .modal-body .eyebrow{color:var(--gold-deep)}
+  .modal-body .eyebrow::before{background:var(--gold)}
+  .modal-body h3{
+    font-family:'Playfair Display',serif;font-size:clamp(1.7rem,2.6vw,2.2rem);
+    color:var(--navy);line-height:1.2;margin:10px 0 6px;
+  }
+  .modal-sub{
+    font-size:.88rem;color:var(--gold-deep);font-weight:600;
+    letter-spacing:.04em;margin-bottom:22px;
+  }
+  .modal-body p{color:var(--muted);font-size:.98rem;margin-bottom:14px;line-height:1.6}
+  .modal-body p strong{color:var(--navy)}
+  .modal-quote{
+    font-family:'Playfair Display',serif;font-style:italic;
+    font-size:1.05rem;color:var(--navy);
+    padding:16px 20px;border-left:3px solid var(--gold);
+    background:linear-gradient(90deg,rgba(212,168,75,.1),transparent);
+    border-radius:0 12px 12px 0;margin:20px 0 22px;
+  }
+  .modal-body .leader-tags .ltag{
+    color:var(--gold-deep);background:rgba(212,168,75,.12);
+    border-color:rgba(212,168,75,.28);
+  }
+
+  /* Etiquetas de atributos bajo la bio de la presidenta */
+  .leader-tags{
+    display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;
+  }
+  .leader-tags .ltag{
+    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+    color:var(--gold-soft);padding:7px 14px;border-radius:999px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(232,207,142,.28);
+    backdrop-filter:blur(6px);
+  }
+
+  /* BRIDGE ENTRE LIDERAZGO Y EQUIPO (dentro de .leader) */
+  .team-bridge{
+    text-align:center;max-width:780px;margin:48px auto 28px;position:relative;z-index:1;
+  }
+  .team-bridge::before{
+    content:"";display:block;width:56px;height:2px;margin:0 auto 18px;
+    background:linear-gradient(90deg,var(--magenta),var(--gold));border-radius:999px;
+  }
+  .team-bridge .eyebrow{color:var(--gold-soft);justify-content:center}
+  .team-bridge .eyebrow::before{background:var(--gold-soft)}
+  .team-bridge h3{
+    font-family:'Playfair Display',serif;font-size:clamp(1.4rem,2vw,1.75rem);
+    color:#fff;font-weight:600;line-height:1.3;margin:6px 0 0;
+  }
+
+  /* Team grid dentro de Liderazgo (fondo oscuro) */
+  .leader .leader-team-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+    position:relative;z-index:1;margin-bottom:60px;
+  }
+  .leader .team-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+    backdrop-filter:blur(8px);box-shadow:none;
+  }
+  .leader .team-card:hover{
+    background:rgba(255,255,255,.1);border-color:var(--gold-soft);
+    transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.25);
+  }
+  .leader .team-card h4{color:#fff}
+  .leader .team-card .role{color:var(--gold-soft)}
+  .leader .team-card p{color:rgba(255,255,255,.75)}
+  .leader .team-avatar{
+    border-color:rgba(255,255,255,.2);
+    box-shadow:0 6px 16px rgba(0,0,0,.35);
+  }
+
+  /* Backing dentro de Liderazgo */
+  .leader .backing{position:relative;z-index:1}
+  .leader .backing .eyebrow{color:var(--gold)}
+  .leader .backing-body h3,
+  .leader .backing-body p,
+  .leader .backing-list li{color:initial}
+  .leader .backing-body p{color:var(--muted)}
+  .leader .backing-body h3{color:var(--navy)}
+
+  /* CALENDARIO / ACTIVIDADES */
+  .cal-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+    margin:40px 0 30px;padding:22px;border-radius:var(--radius);
+    background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .cal-month{
+    display:flex;flex-direction:column;gap:8px;padding:14px 16px;
+    border-radius:14px;background:var(--bg-soft);text-align:left;
+    transition:all .3s;border:1px solid transparent;
+  }
+  .cal-month:hover{background:#fff;border-color:var(--gold);box-shadow:var(--shadow)}
+  .cal-month .cal-m{
+    font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--navy);font-weight:700;
+  }
+  .cal-month .cal-dots{display:flex;gap:6px;margin:4px 0}
+  .cal-month .cal-dots .d{
+    width:10px;height:10px;border-radius:50%;background:rgba(26,58,110,.14);
+  }
+  .cal-month .cal-dots .d.on{
+    background:linear-gradient(135deg,var(--magenta),var(--gold));
+    box-shadow:0 0 0 2px rgba(230,50,125,.12);
+  }
+  .cal-month .cal-count{
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;
+  }
+
+  .cal-tabs{
+    display:flex;gap:8px;margin:20px 0 30px;padding:6px;
+    background:var(--bg-soft);border-radius:999px;width:fit-content;
+    border:1px solid var(--line);
+  }
+  .cal-tab{
+    border:none;background:transparent;cursor:pointer;padding:10px 22px;
+    border-radius:999px;font-family:'Inter',sans-serif;font-weight:600;font-size:.92rem;
+    color:var(--muted);display:flex;align-items:center;gap:10px;transition:all .25s;
+  }
+  .cal-tab .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+  .cal-tab .dot.pink{background:var(--magenta)}
+  .cal-tab .dot.gold{background:var(--gold)}
+  .cal-tab .badge{
+    font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;
+    background:rgba(26,58,110,.08);color:var(--navy);min-width:22px;text-align:center;
+  }
+  .cal-tab:hover{color:var(--navy)}
+  .cal-tab.active{
+    background:#fff;color:var(--navy);
+    box-shadow:0 4px 12px rgba(26,58,110,.10);
+  }
+  .cal-tab.active .badge{background:linear-gradient(135deg,var(--magenta),var(--gold));color:#fff}
+
+  .cal-panel{display:none}
+  .cal-panel.active{display:block}
+  .cal-list{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .cal-item{
+    display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+    padding:22px 26px;border-radius:var(--radius);background:#fff;
+    border:1px solid var(--line);transition:all .3s;
+  }
+  .cal-item:hover{
+    border-color:var(--gold);box-shadow:var(--shadow-lg);
+    transform:translateX(4px);
+  }
+  .cal-date{
+    flex-shrink:0;width:82px;padding:10px 0;border-radius:14px;
+    background:linear-gradient(180deg,var(--navy-deep),var(--navy));
+    color:#fff;text-align:center;position:relative;overflow:hidden;
+    box-shadow:0 6px 14px rgba(26,58,110,.22);
+  }
+  .cal-date::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:4px;
+    background:linear-gradient(90deg,var(--magenta),var(--gold));
+  }
+  .cal-date .m{
+    display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold-soft);font-weight:700;padding-top:4px;
+  }
+  .cal-date strong{
+    display:block;font-family:'Playfair Display',serif;font-size:2.2rem;line-height:1;margin:4px 0;
+  }
+  .cal-date .y{
+    display:block;font-size:.7rem;letter-spacing:.1em;color:rgba(255,255,255,.7);
+  }
+  .cal-date-soft{
+    background:linear-gradient(180deg,#f5d68a,#d4a84b);
+  }
+  .cal-date-soft::before{background:linear-gradient(90deg,var(--magenta),#fff)}
+  .cal-date-soft strong{color:var(--navy)}
+  .cal-date-soft .m,.cal-date-soft .y{color:rgba(26,58,110,.72)}
+  .cal-date-past{
+    background:linear-gradient(180deg,#eadfc7,#c9b37f);
+    box-shadow:0 4px 10px rgba(180,140,60,.18);
+  }
+  .cal-date-past::before{background:linear-gradient(90deg,var(--gold),var(--gold-deep))}
+  .cal-date-past strong{color:var(--navy)}
+  .cal-date-past .m,.cal-date-past .y{color:rgba(26,58,110,.7)}
+
+  .cal-body{min-width:0}
+  .cal-tag{
+    display:inline-block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+    font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:8px;
+  }
+  .cal-tag.tag-pink{background:rgba(230,50,125,.10);color:var(--magenta)}
+  .cal-tag.tag-cyan{background:rgba(46,196,217,.12);color:#0c7bb3}
+  .cal-tag.tag-gold{background:rgba(212,168,75,.16);color:var(--gold-deep)}
+  .cal-tag.tag-done{background:rgba(26,58,110,.08);color:var(--navy)}
+  .cal-body h4{font-size:1.1rem;color:var(--navy);margin-bottom:4px;font-weight:700}
+  .cal-body p{color:var(--muted);font-size:.92rem;margin-bottom:10px}
+  .cal-meta{
+    display:flex;flex-wrap:wrap;gap:16px;font-size:.82rem;color:var(--muted);
+  }
+  .cal-meta span{display:inline-flex;align-items:center;gap:6px}
+  .cal-meta svg{color:var(--gold);flex-shrink:0}
+  .cal-meta .cap{
+    color:var(--gold);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem;
+    padding:2px 10px;border-radius:999px;background:rgba(212,168,75,.12);
+  }
+  .cal-cta{
+    padding:10px 20px;border-radius:999px;font-size:.82rem;font-weight:600;
+    background:linear-gradient(135deg,var(--magenta),#c9206e);color:#fff;
+    white-space:nowrap;transition:all .3s;letter-spacing:.04em;
+  }
+  .cal-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(230,50,125,.28);color:#fff}
+  .cal-item-past{opacity:.85}
+  .cal-item-past:hover{opacity:1}
+  .cal-item-soft{background:linear-gradient(90deg,#fff,#fdf8ee)}
+
+  /* PLAN DE TRABAJO */
+  .plan{
+    background:
+      radial-gradient(700px 380px at 80% 20%, rgba(212,168,75,.14), transparent 60%),
+      radial-gradient(700px 380px at 10% 90%, rgba(230,50,125,.10), transparent 60%),
+      linear-gradient(180deg,#fff 0%,#fdf8ee 100%);
+    position:relative;overflow:hidden;
+  }
+  .plan-head{text-align:center;max-width:780px;margin:0 auto 60px}
+  .plan-head h2{margin-left:auto;margin-right:auto}
+  .plan-head .section-lead{margin:0 auto}
+  .plan-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .plan-item{
+    display:flex;gap:22px;padding:30px 28px;border-radius:var(--radius);
+    background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:transform .3s ease, box-shadow .3s ease;position:relative;overflow:hidden;
+  }
+  .plan-item::before{
+    content:"";position:absolute;top:0;left:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--magenta),var(--gold));
+  }
+  .plan-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .plan-num{
+    flex-shrink:0;width:56px;height:56px;border-radius:14px;
+    background:linear-gradient(135deg,var(--navy-deep),var(--navy));
+    color:var(--gold-soft);font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 14px rgba(26,58,110,.25);
+  }
+  .plan-body h4{font-size:1.12rem;color:var(--navy);margin-bottom:8px}
+  .plan-body p{color:var(--muted);font-size:.94rem;margin-bottom:10px}
+  .plan-body .tag{
+    display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;
+  }
+
+  /* EQUIPO Y RESPALDO */
+  .team{
+    background:linear-gradient(180deg,#fbeef2 0%,#fff 100%);
+    position:relative;overflow:hidden;
+  }
+  .team-head{text-align:center;max-width:780px;margin:0 auto 56px}
+  .team-head h2{margin-left:auto;margin-right:auto}
+  .team-head .section-lead{margin:0 auto}
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:60px}
+  .team-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 22px;text-align:center;transition:all .3s;box-shadow:var(--shadow);
+  }
+  .team-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--gold)}
+  .team-avatar{
+    width:92px;height:92px;border-radius:50%;margin:0 auto 18px;
+    background:linear-gradient(135deg,var(--magenta),var(--gold));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;
+    border:3px solid #fff;box-shadow:0 6px 16px rgba(26,58,110,.18);overflow:hidden;
+  }
+  .team-avatar-photo img{
+    width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;
+  }
+  .team-card h4{font-size:1.05rem;color:var(--navy);margin-bottom:4px}
+  .team-card .role{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .team-card p{color:var(--muted);font-size:.88rem;margin-top:12px}
+
+  .backing{
+    background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    padding:40px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;
+  }
+  .backing-photo{
+    border-radius:18px;overflow:hidden;aspect-ratio:4/3;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .backing-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .backing-body .eyebrow{color:var(--gold)}
+  .backing-body h3{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--navy);margin-bottom:14px;line-height:1.25}
+  .backing-body p{color:var(--muted);font-size:1rem;margin-bottom:12px}
+  .backing-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:18px}
+  .backing-list li{
+    display:flex;align-items:flex-start;gap:10px;font-size:.95rem;color:var(--ink);
+  }
+  .backing-list li::before{
+    content:"";width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:8px;
+    background:linear-gradient(135deg,var(--magenta),var(--gold));
+  }
+
+  /* FOOTER */
+  footer{
+    background:
+      radial-gradient(700px 300px at 15% 0%, rgba(230,50,125,.16), transparent 60%),
+      linear-gradient(180deg,var(--navy-deep) 0%,var(--navy) 100%);
+    color:rgba(255,255,255,.78);padding:80px 0 32px;position:relative;overflow:hidden;
+  }
+  footer::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--magenta),var(--gold),var(--magenta));
+  }
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:50px;margin-bottom:50px}
+  footer .brand-text strong{color:#fff}
+  footer p{font-size:.92rem;margin-top:18px;color:rgba(255,255,255,.68)}
+  footer h4{color:#fff;font-family:'Inter',sans-serif;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px;font-weight:600}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  footer ul a{font-size:.92rem;color:rgba(255,255,255,.72);transition:color .2s}
+  footer ul a:hover{color:var(--gold-soft)}
+  .social{display:flex;gap:10px;margin-top:16px}
+  .social a{
+    width:40px;height:40px;border-radius:50%;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+    display:flex;align-items:center;justify-content:center;color:#fff;transition:all .2s;
+  }
+  .social a:hover{background:var(--magenta);border-color:var(--magenta);transform:translateY(-2px)}
+  .social svg{width:16px;height:16px}
+  .copy{padding-top:28px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:.82rem;color:rgba(255,255,255,.5)}
+
+  /* REVEAL ANIMATION */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.is-visible{opacity:1;transform:translateY(0)}
+
+  /* RESPONSIVE */
+  @media (max-width:960px){
+    .section{padding:80px 0}
+    .hero{padding:140px 0 80px}
+    .hero-grid,.about-grid,.leader-grid,.impact-grid{grid-template-columns:1fr;gap:50px}
+    .pillars-grid,.init-grid,.test-grid,.act-grid,.join-grid,.plan-grid{grid-template-columns:1fr}
+    .team-grid,.leader .leader-team-grid{grid-template-columns:repeat(2,1fr)}
+    .backing{grid-template-columns:1fr;padding:30px;gap:28px}
+    .cal-strip{grid-template-columns:repeat(2,1fr)}
+    .cal-item{grid-template-columns:auto 1fr;gap:18px;padding:18px}
+    .cal-cta{grid-column:1 / -1;text-align:center}
+    .allies-row{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:34px}
+    .menu{
+      position:fixed;top:72px;left:0;right:0;background:#fff;
+      flex-direction:column;padding:26px;gap:18px;align-items:flex-start;
+      border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .3s;
+      box-shadow:var(--shadow);
+    }
+    .menu.open{transform:translateY(0)}
+    .menu .btn{width:100%;justify-content:center}
+    .burger{display:block}
+    .leader .values{grid-template-columns:1fr}
+    .hero-badge{right:20px;bottom:-16px}
+  }
+  @media (max-width:600px){
+    .footer-grid{grid-template-columns:1fr}
+    .allies-row{grid-template-columns:1fr 1fr}
+    .impact-stats{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Mujeres Progresistas de San Juan">
+      <img class="logo-mark" src="logo-oficial.png" alt="Mujeres Progresistas de San Juan" />
+    </a>
+    <div class="menu" id="menu">
+      <a href="#quienes-somos">Quiénes Somos</a>
+      <a href="#liderazgo">Liderazgo</a>
+      <a href="#plan">Plan</a>
+      <a href="#iniciativas">Iniciativas</a>
+      <a href="#involucrate" class="btn btn-primary">Únete</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <!-- arco dorado estilo logo -->
+  <svg class="arc" viewBox="0 0 1200 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="goldArc" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#e8cf8e" stop-opacity="0"/>
+        <stop offset="30%" stop-color="#d4a84b" stop-opacity="1"/>
+        <stop offset="70%" stop-color="#b8872e" stop-opacity="1"/>
+        <stop offset="100%" stop-color="#e8cf8e" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M 0 260 Q 600 -40 1200 260" stroke="url(#goldArc)" stroke-width="5" fill="none"/>
+  </svg>
+  <!-- sparkles: 3 puntos en lugar de 6 (limpieza A1) -->
+  <div class="sparkle s-gold" style="top:14%;left:8%;width:22px;height:22px"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 7.2L21 11l-7.2 1.8L12 20l-1.8-7.2L3 11l7.2-1.8z"/></svg></div>
+  <div class="sparkle s-pink" style="top:22%;right:10%;width:18px;height:18px"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 7.2L21 11l-7.2 1.8L12 20l-1.8-7.2L3 11l7.2-1.8z"/></svg></div>
+  <div class="sparkle s-gold" style="top:58%;left:4%;width:14px;height:14px"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 7.2L21 11l-7.2 1.8L12 20l-1.8-7.2L3 11l7.2-1.8z"/></svg></div>
+
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Movimiento de mujeres · San Juan, PR</span>
+      <h1><span class="nav-c">Fortaleciendo</span> <span class="pink">mujeres, familias</span><br/><span class="nav-c">y comunidades en</span> <span class="accent">San Juan</span></h1>
+      <p class="lead">Creamos oportunidades para que cada mujer pueda avanzar, tomar control de su futuro y construir un mejor bienestar para su familia.</p>
+      <div class="hero-ctas">
+        <a href="#iniciativas" class="btn btn-primary">
+          Conoce nuestras iniciativas
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#involucrate" class="btn btn-outline">Únete al movimiento</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-logo-wrap">
+        <div class="hero-glow"></div>
+        <img class="hero-logo" src="logo-oficial.png" alt="Mujeres Progresistas de San Juan" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- QUIÉNES SOMOS -->
+<section class="section about" id="quienes-somos">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="panel">
+        <img src="fotos/comunidad-mujeres.jpeg" alt="Mujeres Progresistas reunidas en actividad comunitaria" />
+      </div>
+      <div class="panel secondary">
+        <img src="fotos/johanna-hablando.jpeg" alt="Johanna Giusti Flores dirigiéndose a la comunidad" />
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Quiénes Somos</span>
+      <h2 class="section-title">El desarrollo de una ciudad comienza en el hogar.</h2>
+      <p>En <strong>Mujeres Progresistas San Juan</strong> creemos que el verdadero desarrollo de una ciudad comienza en el hogar. Nacemos con el propósito de brindar herramientas prácticas a las mujeres para que puedan tomar decisiones con mayor seguridad, fortalecer sus familias y aportar activamente al bienestar de sus comunidades.</p>
+      <p>Sabemos que muchas mujeres enfrentan retos económicos, familiares y sociales. Por eso, más que hablar de cambio, trabajamos para crearlo — a través de iniciativas que generan oportunidades, conocimiento y apoyo directo.</p>
+      <div class="sig">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7h10M7 12h10M7 17h6"/></svg>
+        <p>Trabajamos con acciones directas, no con promesas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACTO -->
+<section class="section impact" id="impacto">
+  <div class="container impact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Impacto Social</span>
+      <h2 class="section-title">Cada paso cuenta. Cada mujer impactada representa una familia fortalecida.</h2>
+      <p class="section-lead">Seguimos trabajando para ampliar nuestro alcance y generar un impacto cada vez mayor en San Juan.</p>
+    </div>
+    <div class="impact-stats reveal">
+      <div class="stat">
+        <div class="num" data-count="100">+100</div>
+        <div class="label">Mujeres orientadas</div>
+      </div>
+      <div class="stat">
+        <div class="num" data-count="5">+5</div>
+        <div class="label">Comunidades impactadas</div>
+      </div>
+      <div class="stat">
+        <div class="num">+12</div>
+        <div class="label">Talleres realizados</div>
+      </div>
+      <div class="stat">
+        <div class="num">24/7</div>
+        <div class="label">Red de apoyo activa</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIDERAZGO -->
+<section class="section leader" id="liderazgo">
+  <div class="container">
+    <div class="team-bridge reveal" id="equipo" style="margin-top:0">
+      <span class="eyebrow">Liderazgo y Equipo</span>
+      <h3>Un esfuerzo colectivo.</h3>
+      <p class="team-bridge-lead">Mujeres Progresistas de San Juan es un trabajo de grupo — mujeres comprometidas con el desarrollo, el trabajo social y el bienestar de las familias de la ciudad.</p>
+    </div>
+
+    <!-- TODO: Reemplazar placeholders del equipo con nombres, fotos y roles directos -->
+    <div class="team-grid leader-team-grid">
+      <button type="button" class="team-card team-card-action reveal" data-open="modal-johanna" aria-haspopup="dialog">
+        <div class="team-avatar team-avatar-photo">
+          <img src="fotos/johanna-hablando.jpeg" alt="Johanna Giusti Flores" />
+        </div>
+        <h4>Johanna Giusti Flores</h4>
+        <span class="role">Presidenta</span>
+        <p>Trabajadora social, madre y líder comunitaria.</p>
+        <span class="card-more">Ver más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <div class="team-card reveal">
+        <div class="team-avatar">M</div>
+        <h4>Por anunciar</h4>
+        <span class="role">Vicepresidenta</span>
+        <p>Acompaña la dirección y coordinación del movimiento.</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">C</div>
+        <h4>Por anunciar</h4>
+        <span class="role">Coordinación Comunitaria</span>
+        <p>Dirige el trabajo de campo y los encuentros en los barrios.</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">P</div>
+        <h4>Por anunciar</h4>
+        <span class="role">Programas y Talleres</span>
+        <p>Coordina el diseño de los talleres y programas formativos.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PILARES -->
+<section class="section pillars" id="pilares">
+  <div class="container">
+    <div class="pillars-head reveal">
+      <span class="eyebrow">Pilares de Impacto</span>
+      <h2 class="section-title">Tres pilares, un mismo propósito.</h2>
+      <p class="section-lead">Cada acción que impulsamos se construye sobre estos tres pilares que conectan a la mujer con su familia y su comunidad.</p>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar p1 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M12 3l2.39 4.84L20 9l-4 3.9.94 5.5L12 15.77 7.06 18.4 8 12.9 4 9l5.61-1.16L12 3z"/></svg>
+        </div>
+        <h3>Empoderamiento de la Mujer</h3>
+        <p>Brindamos herramientas prácticas para que cada mujer pueda tomar control de sus decisiones, desarrollar su potencial y construir estabilidad en su vida.</p>
+        <ul>
+          <li>Educación financiera</li>
+          <li>Desarrollo personal</li>
+          <li>Liderazgo y confianza</li>
+        </ul>
+      </div>
+      <div class="pillar p2 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M3 10l9-7 9 7v11a1 1 0 01-1 1h-5v-7H10v7H5a1 1 0 01-1-1V10z"/></svg>
+        </div>
+        <h3>Fortalecimiento Familiar</h3>
+        <p>Una mujer fortalecida impacta directamente la estabilidad de su hogar. Apoyamos a madres y familias con herramientas que promueven organización, estabilidad económica y bienestar integral.</p>
+        <ul>
+          <li>Apoyo a madres</li>
+          <li>Organización financiera del hogar</li>
+          <li>Estabilidad y bienestar</li>
+        </ul>
+      </div>
+      <div class="pillar p3 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="24" height="24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 20c0-2.2 2-3.5 4-3.5s4 1.3 4 3.5"/></svg>
+        </div>
+        <h3>Impacto Comunitario</h3>
+        <p>Las comunidades más fuertes comienzan con mujeres activas y comprometidas. Fomentamos la participación, el liderazgo comunitario y la colaboración.</p>
+        <ul>
+          <li>Voluntariado y redes de apoyo</li>
+          <li>Actividades comunitarias</li>
+          <li>Colaboración y liderazgo local</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN DE TRABAJO -->
+<section class="section plan" id="plan">
+  <div class="container">
+    <div class="plan-head reveal">
+      <span class="eyebrow">Plan de Trabajo</span>
+      <h2 class="section-title">Las áreas en las que enfocamos nuestro trabajo.</h2>
+      <p class="section-lead">Un plan pensado para acompañar a la mujer en cada etapa — desde lo personal hasta lo comunitario — con herramientas prácticas y apoyo cercano.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="plan-item reveal">
+        <div class="plan-num">01</div>
+        <div class="plan-body">
+          <span class="tag">Educación Financiera</span>
+          <h4>Talleres de planificación y presupuesto familiar</h4>
+          <p>Espacios para que mujeres y madres aprendan a organizar sus finanzas, crear un presupuesto y tomar decisiones con mayor seguridad para su hogar.</p>
+        </div>
+      </div>
+      <div class="plan-item reveal">
+        <div class="plan-num">02</div>
+        <div class="plan-body">
+          <span class="tag">Desarrollo Personal</span>
+          <h4>Programas de liderazgo y confianza</h4>
+          <p>Herramientas prácticas para fortalecer la confianza, la comunicación y la capacidad de tomar decisiones en el día a día.</p>
+        </div>
+      </div>
+      <div class="plan-item reveal">
+        <div class="plan-num">03</div>
+        <div class="plan-body">
+          <span class="tag">Fortalecimiento Familiar</span>
+          <h4>Apoyo a madres jefas de hogar</h4>
+          <p>Acompañamiento y orientación para madres que sostienen su familia, con enfoque en estabilidad, bienestar y redes de apoyo.</p>
+        </div>
+      </div>
+      <div class="plan-item reveal">
+        <div class="plan-num">04</div>
+        <div class="plan-body">
+          <span class="tag">Redes Comunitarias</span>
+          <h4>Encuentros de mujeres en los barrios</h4>
+          <p>Espacios de diálogo y construcción de redes en Río Piedras, Santurce, Puerta de Tierra, Hato Rey y Barrio Obrero.</p>
+        </div>
+      </div>
+      <div class="plan-item reveal">
+        <div class="plan-num">05</div>
+        <div class="plan-body">
+          <span class="tag">Salud y Bienestar</span>
+          <h4>Orientación en bienestar integral</h4>
+          <p>Charlas y actividades sobre bienestar físico, emocional y mental — porque una mujer fortalecida sostiene a su familia.</p>
+        </div>
+      </div>
+      <div class="plan-item reveal">
+        <div class="plan-num">06</div>
+        <div class="plan-body">
+          <span class="tag">Voluntariado</span>
+          <h4>Participación y liderazgo local</h4>
+          <p>Oportunidades para que mujeres aporten su tiempo y talento en iniciativas que fortalecen a las comunidades de San Juan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INICIATIVAS / ACTIVIDADES -->
+<section class="section initiatives" id="iniciativas">
+  <div class="container">
+    <div class="reveal" style="max-width:820px">
+      <span class="eyebrow">Iniciativas y Actividades</span>
+      <h2 class="section-title">Lo que hemos hecho y lo que viene.</h2>
+      <p class="section-lead">Talleres, encuentros y programas para las mujeres de San Juan — un trabajo constante en los barrios de nuestra ciudad.</p>
+    </div>
+
+    <!-- Calendario resumen: próximos 3 meses con barras y conteo de actividades -->
+    <div class="cal-strip reveal">
+      <div class="cal-month">
+        <span class="cal-m">Mayo</span>
+        <div class="cal-dots">
+          <span class="d on"></span><span class="d"></span><span class="d on"></span><span class="d"></span>
+        </div>
+        <span class="cal-count">2 actividades</span>
+      </div>
+      <div class="cal-month">
+        <span class="cal-m">Junio</span>
+        <div class="cal-dots">
+          <span class="d on"></span><span class="d"></span><span class="d on"></span><span class="d"></span>
+        </div>
+        <span class="cal-count">2 actividades</span>
+      </div>
+      <div class="cal-month">
+        <span class="cal-m">Julio</span>
+        <div class="cal-dots">
+          <span class="d"></span><span class="d on"></span><span class="d"></span><span class="d"></span>
+        </div>
+        <span class="cal-count">1 actividad</span>
+      </div>
+      <div class="cal-month">
+        <span class="cal-m">Agosto</span>
+        <div class="cal-dots">
+          <span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span>
+        </div>
+        <span class="cal-count">Por anunciar</span>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="cal-tabs reveal">
+      <button class="cal-tab active" data-tab="upcoming" type="button">
+        <span class="dot pink"></span> Próximas
+        <span class="badge">6</span>
+      </button>
+      <button class="cal-tab" data-tab="past" type="button">
+        <span class="dot gold"></span> Realizadas
+        <span class="badge">5</span>
+      </button>
+    </div>
+
+    <!-- Próximas -->
+    <!-- TODO: Ajustar fechas, horas y lugares específicos cuando se confirmen -->
+    <div class="cal-panel active" data-panel="upcoming">
+      <ul class="cal-list">
+        <li class="cal-item reveal">
+          <div class="cal-date">
+            <span class="m">May</span>
+            <strong>10</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-pink">Educación Financiera</span>
+            <h4>Taller de Planificación Financiera</h4>
+            <p>Aprende a organizar un presupuesto para tu hogar y a tomar decisiones con mayor seguridad.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sábado · 10:00 AM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Río Piedras</span>
+              <span class="cap">40 espacios</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Reservar</a>
+        </li>
+        <li class="cal-item reveal">
+          <div class="cal-date">
+            <span class="m">May</span>
+            <strong>24</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-cyan">Comunidad</span>
+            <h4>Encuentro Comunitario de Mujeres</h4>
+            <p>Un espacio de apoyo y diálogo para construir redes entre mujeres de la comunidad.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sábado · 3:00 PM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Santurce</span>
+              <span class="cap">60 espacios</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Reservar</a>
+        </li>
+        <li class="cal-item reveal">
+          <div class="cal-date">
+            <span class="m">Jun</span>
+            <strong>07</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-gold">Desarrollo Personal</span>
+            <h4>Programa de Desarrollo Personal</h4>
+            <p>Herramientas prácticas para fortalecer la confianza y el liderazgo personal.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sábado · 9:30 AM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Puerta de Tierra</span>
+              <span class="cap">35 espacios</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Reservar</a>
+        </li>
+        <li class="cal-item reveal">
+          <div class="cal-date">
+            <span class="m">Jun</span>
+            <strong>21</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-pink">Fortalecimiento Familiar</span>
+            <h4>Charla: Madres Jefas de Hogar</h4>
+            <p>Orientación y acompañamiento para madres que sostienen su familia, con enfoque en estabilidad y bienestar.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sábado · 10:00 AM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Hato Rey</span>
+              <span class="cap">50 espacios</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Reservar</a>
+        </li>
+        <li class="cal-item reveal">
+          <div class="cal-date">
+            <span class="m">Jul</span>
+            <strong>12</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-cyan">Voluntariado</span>
+            <h4>Encuentro de Voluntarias</h4>
+            <p>Únete al grupo de mujeres que aportan su tiempo y talento a las iniciativas del movimiento.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sábado · 2:00 PM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Barrio Obrero</span>
+              <span class="cap">Sin límite</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Reservar</a>
+        </li>
+        <li class="cal-item cal-item-soft reveal">
+          <div class="cal-date cal-date-soft">
+            <span class="m">TBD</span>
+            <strong>•</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-gold">Bienestar</span>
+            <h4>Charla de Bienestar Integral</h4>
+            <p>Fecha por anunciar. Abierto a toda mujer interesada — avisaremos por WhatsApp e Instagram.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Por anunciar</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>San Juan</span>
+            </div>
+          </div>
+          <a href="#involucrate" class="cal-cta">Apartar interés</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Realizadas -->
+    <!-- TODO: Sustituir con actividades pasadas reales — fechas, ubicaciones y conteo de participantes -->
+    <div class="cal-panel" data-panel="past">
+      <ul class="cal-list">
+        <li class="cal-item cal-item-past reveal">
+          <div class="cal-date cal-date-past">
+            <span class="m">Mar</span>
+            <strong>15</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-done">Realizada · Educación Financiera</span>
+            <h4>Taller de Planificación Financiera</h4>
+            <p>Primer taller del año — 38 mujeres aprendieron a organizar su presupuesto familiar.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M20 6L9 17l-5-5"/></svg>Completada</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Río Piedras</span>
+              <span class="cap">38 participantes</span>
+            </div>
+          </div>
+        </li>
+        <li class="cal-item cal-item-past reveal">
+          <div class="cal-date cal-date-past">
+            <span class="m">Feb</span>
+            <strong>22</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-done">Realizada · Comunidad</span>
+            <h4>Encuentro Comunitario de Mujeres</h4>
+            <p>Encuentro de redes de apoyo — conversaciones, experiencias compartidas y alianzas nuevas.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M20 6L9 17l-5-5"/></svg>Completada</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Santurce</span>
+              <span class="cap">54 participantes</span>
+            </div>
+          </div>
+        </li>
+        <li class="cal-item cal-item-past reveal">
+          <div class="cal-date cal-date-past">
+            <span class="m">Feb</span>
+            <strong>08</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-done">Realizada · Desarrollo Personal</span>
+            <h4>Charla: Confianza y Liderazgo</h4>
+            <p>Espacio para trabajar la confianza personal y la voz propia en el hogar y la comunidad.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M20 6L9 17l-5-5"/></svg>Completada</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Puerta de Tierra</span>
+              <span class="cap">32 participantes</span>
+            </div>
+          </div>
+        </li>
+        <li class="cal-item cal-item-past reveal">
+          <div class="cal-date cal-date-past">
+            <span class="m">Ene</span>
+            <strong>25</strong>
+            <span class="y">2026</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-done">Realizada · Movimiento</span>
+            <h4>Lanzamiento de Mujeres Progresistas SJ</h4>
+            <p>Acto de presentación del movimiento con mujeres de distintas comunidades de San Juan.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M20 6L9 17l-5-5"/></svg>Completada</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>San Juan</span>
+              <span class="cap">+100 asistentes</span>
+            </div>
+          </div>
+        </li>
+        <li class="cal-item cal-item-past reveal">
+          <div class="cal-date cal-date-past">
+            <span class="m">Dic</span>
+            <strong>14</strong>
+            <span class="y">2025</span>
+          </div>
+          <div class="cal-body">
+            <span class="cal-tag tag-done">Realizada · Comunidad</span>
+            <h4>Actividad Navideña para Madres</h4>
+            <p>Encuentro de cierre de año con madres de la comunidad — espacio de apoyo y celebración.</p>
+            <div class="cal-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M20 6L9 17l-5-5"/></svg>Completada</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Hato Rey</span>
+              <span class="cap">45 participantes</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="reveal" style="margin-top:44px;text-align:center">
+      <a href="#involucrate" class="btn btn-outline">
+        Reserva tu espacio
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="section gallery" id="galeria">
+  <div class="container">
+    <div class="reveal" style="max-width:720px">
+      <span class="eyebrow">Momentos del movimiento</span>
+      <h2 class="section-title">La comunidad, en imágenes.</h2>
+      <p class="section-lead">Cada encuentro es un paso en el fortalecimiento de mujeres y familias de San Juan.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gshot big reveal">
+        <img src="fotos/comunidad-mujeres.jpeg" alt="Encuentro comunitario de Mujeres Progresistas San Juan" loading="lazy" />
+        <figcaption class="cap">Encuentro de mujeres — un movimiento que crece</figcaption>
+      </figure>
+      <figure class="gshot tall reveal">
+        <img src="fotos/johanna-hablando.jpeg" alt="Johanna Giusti Flores dirigiéndose a la comunidad" loading="lazy" />
+        <figcaption class="cap">Johanna Giusti Flores dirigiéndose a la comunidad</figcaption>
+      </figure>
+      <figure class="gshot wide reveal">
+        <img src="fotos/apoyo-institucional.jpeg" alt="Mujeres Progresistas San Juan con apoyo institucional" loading="lazy" />
+        <figcaption class="cap">Apoyo institucional al movimiento</figcaption>
+      </figure>
+      <!-- TODO: Reemplazar estos placeholders con fotos reales de talleres, encuentros y actividades -->
+      <figure class="gshot wide ph reveal"><span>Próximas fotos</span></figure>
+      <figure class="gshot wide ph reveal"><span>Próximas fotos</span></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="section testimonials">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:720px;margin:0 auto">
+      <span class="eyebrow">Testimonios</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto">Voces de mujeres que avanzan.</h2>
+    </div>
+    <!-- TODO: Reemplazar por testimonios reales. Ideal: nombre completo + barrio + foto (opcional) + cita textual -->
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <p>Aprendí a organizar mis finanzas y hoy tengo más control sobre mi hogar.</p>
+        <div class="test-who">
+          <div class="test-avatar">M</div>
+          <div><strong>Participante de taller</strong><span>Río Piedras · Educación financiera</span></div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <p>Este espacio me ayudó a sentirme apoyada y a tomar decisiones con más confianza.</p>
+        <div class="test-who">
+          <div class="test-avatar">C</div>
+          <div><strong>Miembro de la red</strong><span>Santurce · Encuentro comunitario</span></div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <p>Aquí encontré herramientas prácticas, no solo palabras.</p>
+        <div class="test-who">
+          <div class="test-avatar">J</div>
+          <div><strong>Madre jefa de hogar</strong><span>Puerta de Tierra · Desarrollo personal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALIANZAS -->
+<section class="section section-tight allies">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:720px;margin:0 auto">
+      <span class="eyebrow">Comunidades que tocamos</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto">Presentes en los barrios de San Juan.</h2>
+      <p class="section-lead">Trabajamos de la mano con mujeres, familias y líderes de las comunidades que forman el corazón de nuestra ciudad.</p>
+    </div>
+    <div class="allies-row">
+      <div class="ally reveal"><span>Río Piedras</span></div>
+      <div class="ally reveal"><span>Santurce</span></div>
+      <div class="ally reveal"><span>Puerta de Tierra</span></div>
+      <div class="ally reveal"><span>Hato Rey</span></div>
+      <div class="ally reveal"><span>Barrio Obrero</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="section section-tight vision">
+  <div class="container vision-wrap reveal">
+    <span class="eyebrow">Visión de Futuro</span>
+    <div class="divider"></div>
+    <blockquote>
+      Visualizamos un San Juan con más oportunidades, donde las mujeres <span class="high">lideran el desarrollo</span> de sus familias y sus comunidades con herramientas prácticas, apoyo y dirección.
+    </blockquote>
+    <p class="tag">Porque cuando una mujer avanza, su familia progresa… y su comunidad se fortalece.</p>
+  </div>
+</section>
+
+<!-- INVOLÚCRATE -->
+<section class="section section-wide join" id="involucrate">
+  <div class="container">
+    <div class="reveal" style="max-width:780px">
+      <span class="eyebrow" style="color:var(--gold-soft)">Involúcrate</span>
+      <h2 class="section-title">Sé parte del cambio en San Juan.</h2>
+      <p class="section-lead">Este movimiento crece contigo. Si crees en el desarrollo de las mujeres, el fortalecimiento de la familia y el bienestar de nuestras comunidades, este espacio es para ti.</p>
+    </div>
+    <div class="join-grid">
+      <div class="join-card c1 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" width="22" height="22"><path d="M12 21s-7-4.5-7-11a4 4 0 018-1 4 4 0 018 1c0 6.5-7 11-7 11h-2z"/></svg>
+        </div>
+        <h3>Participa en actividades</h3>
+        <p>Únete a talleres, encuentros y programas diseñados para avanzar con propósito.</p>
+      </div>
+      <div class="join-card c2 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" width="22" height="22"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8"/></svg>
+        </div>
+        <h3>Únete como voluntaria</h3>
+        <p>Aporta tu tiempo y talento a iniciativas que transforman hogares y comunidades.</p>
+      </div>
+      <div class="join-card c3 reveal">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" width="22" height="22"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+        </div>
+        <h3>Forma parte de la red</h3>
+        <p>Conecta con mujeres que comparten la visión de una comunidad más fuerte.</p>
+      </div>
+    </div>
+    <div class="join-cta">
+      <!-- TODO: Reemplazar 17871234567 con el número real de WhatsApp (formato internacional, sin +) -->
+      <a href="https://wa.me/17871234567?text=Hola%2C%20me%20interesa%20ser%20parte%20de%20Mujeres%20Progresistas%20San%20Juan" target="_blank" rel="noopener" class="btn btn-gold">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Únete por WhatsApp
+      </a>
+      <a href="https://instagram.com/mujeresprogresistassj" target="_blank" rel="noopener" class="btn btn-outline" style="color:#fff;border-color:var(--gold-soft);margin-left:12px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Síguenos en Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <img src="logo-oficial.png" alt="Mujeres Progresistas" style="width:52px;height:52px;border-radius:50%;border:2px solid var(--gold)" />
+          <div class="brand-text">
+            <strong style="color:#fff"><span style="color:#f799c2">Mujeres</span> <span style="color:#fff">Progresistas</span></strong>
+            <span style="color:var(--gold-soft)">De San Juan</span>
+          </div>
+        </div>
+        <p>Fortaleciendo mujeres, familias y comunidades con acciones directas y resultados tangibles en San Juan, Puerto Rico.</p>
+        <!-- TODO: Reemplazar handles/numeros placeholder con los reales -->
+        <div class="social">
+          <a href="https://wa.me/17871234567" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg></a>
+          <a href="https://instagram.com/mujeresprogresistassj" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://facebook.com/mujeresprogresistassj" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-8h3l.5-4H13V7.5c0-1.2.3-2 2-2h2V2.1c-.4 0-1.6-.1-2.8-.1C11.5 2 10 4 10 7v3H7v4h3v8h3z"/></svg></a>
+          <a href="mailto:info@mujeresprogresistassj.org" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="#quienes-somos">Quiénes Somos</a></li>
+          <li><a href="#liderazgo">Liderazgo</a></li>
+          <li><a href="#pilares">Pilares</a></li>
+          <li><a href="#iniciativas">Iniciativas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Movimiento</h4>
+        <ul>
+          <li><a href="#impacto">Impacto</a></li>
+          <li><a href="#involucrate">Involúcrate</a></li>
+          <li><a href="#involucrate">Voluntariado</a></li>
+          <li><a href="#involucrate">Red de Apoyo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>San Juan, Puerto Rico</li>
+          <li><a href="https://wa.me/17871234567" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@mujeresprogresistassj.org">info@mujeresprogresistassj.org</a></li>
+          <li><a href="https://instagram.com/mujeresprogresistassj" target="_blank" rel="noopener">@mujeresprogresistassj</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="y"></span> Mujeres Progresistas de San Juan. Todos los derechos reservados.</span>
+      <span>Fortaleciendo mujeres, familias y comunidades.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL: Johanna Giusti Flores -->
+<div class="modal" id="modal-johanna" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-johanna-title">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="document">
+    <button class="modal-close" type="button" aria-label="Cerrar" data-close>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="18" height="18"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+    </button>
+    <div class="modal-grid">
+      <div class="modal-photo">
+        <img src="fotos/johanna-hablando.jpeg" alt="Johanna Giusti Flores" />
+        <span class="modal-tag">Presidenta</span>
+      </div>
+      <div class="modal-body">
+        <span class="eyebrow">Presidenta</span>
+        <h3 id="modal-johanna-title">Johanna Giusti Flores</h3>
+        <p class="modal-sub">Trabajadora social · Madre · Líder comunitaria</p>
+        <p><strong>Johanna Giusti Flores</strong> es trabajadora social, madre y líder comunitaria con una trayectoria marcada por la resiliencia y el compromiso con las familias de San Juan.</p>
+        <p>Ha enfrentado retos personales que la han fortalecido, levantando su hogar con determinación mientras desarrollaba una carrera dedicada al servicio y al trabajo directo con comunidades.</p>
+        <p>Hoy dirige <strong>Mujeres Progresistas San Juan</strong> junto a un grupo de mujeres comprometidas con el desarrollo, el trabajo social y el bienestar de las familias de la ciudad.</p>
+        <blockquote class="modal-quote">Porque sabe —por experiencia propia— que cuando una mujer se levanta, todo a su alrededor cambia.</blockquote>
+        <div class="leader-tags">
+          <span class="ltag">Resiliencia</span>
+          <span class="ltag">Trabajo social</span>
+          <span class="ltag">Madre</span>
+          <span class="ltag">Líder comunitaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Scroll nav
+  const nav = document.getElementById('nav');
+  const setNav = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+  setNav(); window.addEventListener('scroll', setNav, {passive:true});
+
+  // Burger
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Calendario tabs (Próximas / Realizadas)
+  document.querySelectorAll('.cal-tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll('.cal-tab').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.cal-panel').forEach(p => {
+        p.classList.toggle('active', p.dataset.panel === target);
+      });
+    });
+  });
+
+  // Modal open/close
+  const modals = document.querySelectorAll('.modal');
+  const openModal = (id) => {
+    const m = document.getElementById(id);
+    if (!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    const closeBtn = m.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  };
+  const closeModal = (m) => {
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  };
+  document.querySelectorAll('[data-open]').forEach((btn) => {
+    btn.addEventListener('click', () => openModal(btn.dataset.open));
+  });
+  modals.forEach((m) => {
+    m.querySelectorAll('[data-close]').forEach((el) => {
+      el.addEventListener('click', () => closeModal(m));
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      modals.forEach((m) => m.classList.contains('open') && closeModal(m));
+    }
+  });
+
+  // Year
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
